@@ -8,7 +8,7 @@ theme[main_fg]="#ffffff"
 theme[title]="#e089e2"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#7caff1"
+theme[hi_fg]="#a8c9ff"
 
 # Background color of selected item in processes box
 theme[selected_bg]="#383370"
@@ -23,48 +23,48 @@ theme[inactive_fg]="#383370"
 theme[proc_misc]="#e089e2"
 
 # Box outline and divider line color
-theme[cpu_box]="#76e5a7"
-theme[mem_box]="#76e5a7"
-theme[net_box]="#76e5a7"
-theme[proc_box]="#76e5a7"
+theme[cpu_box]="#f5dda9"
+theme[mem_box]="#f5dda9"
+theme[net_box]="#f5dda9"
+theme[proc_box]="#f5dda9"
 theme[div_line]="#383370"
 
 # Gradient for all meters and graphs
-theme[temp_start]="#7caff1"
-theme[temp_mid]="#9d91f5"
-theme[temp_end]="#76e5a7"
+theme[temp_start]="#a8c9ff"
+theme[temp_mid]="#af93e8"
+theme[temp_end]="#f5dda9"
 
 
-theme[cpu_start]="#7caff1"
-theme[cpu_mid]="#9d91f5"
-theme[cpu_end]="#76e5a7"
+theme[cpu_start]="#a8c9ff"
+theme[cpu_mid]="#af93e8"
+theme[cpu_end]="#f5dda9"
 
 
-theme[free_start]="#9d91f5"
-theme[free_mid]="#ffdc9f"
-theme[free_end]="#ffdc9f"
+theme[free_start]="#af93e8"
+theme[free_mid]="#fe926e"
+theme[free_end]="#ff00ff"
 
 
-theme[cached_start]="#ffdc9f"
-theme[cached_mid]="#ffdc9f"
-theme[cached_end]="#ffdc9f"
+theme[cached_start]="#fe926e"
+theme[cached_mid]="#fe926e"
+theme[cached_end]="#fe926e"
 
 
-theme[available_start]="#7caff1"
-theme[available_mid]="#7caff1"
-theme[available_end]="#7caff1"
+theme[available_start]="#a8c9ff"
+theme[available_mid]="#a8c9ff"
+theme[available_end]="#a8c9ff"
 
 
-theme[used_start]="#76e5a7"
-theme[used_mid]="#76e5a7"
-theme[used_end]="#76e5a7"
+theme[used_start]="#f5dda9"
+theme[used_mid]="#f5dda9"
+theme[used_end]="#f5dda9"
 
 
-theme[download_start]="#ffdc9f"
-theme[download_mid]="#7caff1"
-theme[download_end]="#9d91f5"
+theme[download_start]="#fe926e"
+theme[download_mid]="#a8c9ff"
+theme[download_end]="#af93e8"
 
 
-theme[upload_start]="#ffdc9f"
-theme[upload_mid]="#7caff1"
-theme[upload_end]="#9d91f5"
+theme[upload_start]="#fe926e"
+theme[upload_mid]="#a8c9ff"
+theme[upload_end]="#af93e8"

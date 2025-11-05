@@ -10,20 +10,20 @@
 @define-color foreground #ffffff;
 
 @define-color color0 #0f0115;
-@define-color color1 #fe6e6d;
-@define-color color2 #76e5a7;
-@define-color color3 #ffdc9f;
-@define-color color4 #9d91f5;
+@define-color color1 #f5669f;
+@define-color color2 #f5dda9;
+@define-color color3 #fe926e;
+@define-color color4 #af93e8;
 @define-color color5 #e089e2;
-@define-color color6 #7caff1;
+@define-color color6 #a8c9ff;
 @define-color color7 #ebb9da;
 @define-color color8 #383370;
-@define-color color9 #ffcecd;
-@define-color color10 #dcffde;
-@define-color color11 #ffffff;
+@define-color color9 #f8b7ce;
+@define-color color10 #fff4dc;
+@define-color color11 #ffcdc6;
 @define-color color12 #c9c2f9;
 @define-color color13 #f6d6f7;
-@define-color color14 #c1d5f4;
+@define-color color14 #eae2fa;
 @define-color color15 #ffffff;
 
 /* Base GTK theme variables */

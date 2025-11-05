@@ -17,14 +17,14 @@ return {
                 base07 = "#ebb9da", -- Light background
 
                 -- Accent colors (base08-base0F)
-                base08 = "#fe6e6d", -- Variables, errors, red
-                base09 = "#ffcecd", -- Integers, constants, orange
-                base0A = "#ffdc9f", -- Classes, types, yellow
-                base0B = "#76e5a7", -- Strings, green
-                base0C = "#7caff1", -- Support, regex, cyan
-                base0D = "#9d91f5", -- Functions, keywords, blue
+                base08 = "#f5669f", -- Variables, errors, red
+                base09 = "#f8b7ce", -- Integers, constants, orange
+                base0A = "#fe926e", -- Classes, types, yellow
+                base0B = "#f5dda9", -- Strings, green
+                base0C = "#a8c9ff", -- Support, regex, cyan
+                base0D = "#af93e8", -- Functions, keywords, blue
                 base0E = "#e089e2", -- Keywords, storage, magenta
-                base0F = "#ffffff", -- Deprecated, brown/yellow
+                base0F = "#ffcdc6", -- Deprecated, brown/yellow
             },
         },
         config = function(_, opts)

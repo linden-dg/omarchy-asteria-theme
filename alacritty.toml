@@ -5,22 +5,22 @@ foreground = "#ffffff"
 
 [colors.normal]
 black   = "#0f0115"
-red     = "#fe6e6d"
-green   = "#76e5a7"
-yellow  = "#ffdc9f"
-blue    = "#9d91f5"
+red     = "#f5669f"
+green   = "#f5dda9"
+yellow  = "#fe926e"
+blue    = "#af93e8"
 magenta = "#e089e2"
-cyan    = "#7caff1"
+cyan    = "#a8c9ff"
 white   = "#ebb9da"
 
 [colors.bright]
 black   = "#383370"
-red     = "#ffcecd"
-green   = "#dcffde"
-yellow  = "#ffffff"
+red     = "#f8b7ce"
+green   = "#fff4dc"
+yellow  = "#ffcdc6"
 blue    = "#c9c2f9"
 magenta = "#f6d6f7"
-cyan    = "#c1d5f4"
+cyan    = "#eae2fa"
 white   = "#ffffff"
 
 [colors.cursor]
